@@ -1,4 +1,45 @@
 ---
+- id: "calibrat"
+  link: "https://github.com/mishamyrt/calibrat-releases"
+  img: "calibrat@2x.webp"
+  name: "Calibrat"
+  stack: Swift, Rust
+  rounded: true
+  description:
+    ru: |
+      Приложение для калибровки экрана колориметром Calibrite. Легковесная замена официальному приложению.
+    en: |
+      A display calibration app for Calibrite colorimeters. A lightweight alternative to the official software.
+  period:
+    from: "10.2026"
+
+- id: "srez"
+  link: "https://github.com/mishamyrt/srez"
+  img: "srez@2x.webp"
+  name: "Srez"
+  stack: Rust, C, TypeScript
+  description:
+    ru: |
+      Единственный расшифровщик и суммаризатор встреч без сотни других функций. Расшифровка локальная через GigaAM, суммаризация через Codex.
+    en: |
+      A no-frills meeting transcription and summarization app without hundreds of unnecessary features. Local transcription with GigaAM, summarization with Codex.
+  period:
+    from: "09.2026"
+
+- id: "markwasnice"
+  link: "https://github.com/mishamyrt/markwasnice"
+  img: "markwasnice@2x.webp"
+  name: "Markwasnice"
+  rounded: true
+  stack: Swift
+  description:
+    ru: |
+      Минималистичный markdown-редактор с проверкой чистоты текста и типографом, ориентированный на работу с клавиатуры.
+    en: |
+      A minimalist, keyboard-first Markdown editor with built-in text style check and automatic typography.
+  period:
+    from: "06.2026"
+
 - id: "lockdock"
   link: "https://www.raycast.com/mishamyrt/lockdock"
   img: "lockdock@2x.webp"
